@@ -1,4 +1,4 @@
-# Thor X Loki  ⚡
+# Thor X Loki   ⚡
 
 A React + Vite project that transforms a portrait of Thor into an artistic glyph-based visual.
 
